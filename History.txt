@@ -1,0 +1,632 @@
+    1  ls
+    2  rm id_ed25519
+    3  rm id_ed25519.pub
+    4  ls
+    5  cd
+    6  ssh-keygen -t ed25519 -c "EdgarsDremovs1@gmail.com"
+    7  ssh-keygen -t ed25519 -C "EdgarsDremovs1@gmail.com"
+    8  ls .ssh
+    9  cat .ssh / id_ed25519.pub
+   10  cat .ssh/id_ed25519.pub
+   11  git config --global user.email "EdgarsDremakovs1@gmail.com"
+   12  git config --global user.email "X00212206@mytudublin.ie"
+   13  git config --global user.name "EdgarsDremakovs"
+   14  cd devops
+   15  dir
+   16  mkdir dummy
+   17  cd dummy
+   18  git remote add origin git@github.com:EdgarsDremakovs/dummy.git
+   19  git init -b main
+   20  git remote add origin git@github.com:EdgarsDremakovs/dummy.git
+   21  git status
+   22  touch hello.txt
+   23  ls
+   24  git add hello.txt
+   25  git commit
+   26  git commit -m "Test"
+   27  git push
+   28  git push -u origin main
+   29  git log
+   30  git tag -a ver1 5a5d
+   31  git log
+   32  nano ver1
+   33  git fetch --tags
+   34  ls
+   35  echo Howdy > hello.txt
+   36  nano hello.txt
+   37  git log
+   38  nano hello.txt
+   39  git log
+   40  nano hello.sh
+   41  git log
+   42  git add .
+   43  git commit .
+   44  git log
+   45  ls
+   46  cat hello.sh
+   47  git remote add origin git@github.com:EdgarsDremakovs/dummy.git
+   48  git push -u origin main
+   49  git push origin --tags
+   50  dir
+   51  ls .
+   52  cd
+   53  ls
+   54  mv git-notes-CA1.txt devops
+   55  cd devops
+   56  ls
+   57  mv git-notes-CA1.txt dummy#
+   58  mv git-notes-CA1.txt dummy
+   59  dir
+   60  cd dummy#
+   61  ls
+   62  rm dummy#
+   63  ls
+   64  cd
+   65  cd devops
+   66  cd dummy
+   67  ls
+   68  git add .
+   69  git commit .
+   70  git commit -m "git-text"
+   71  git push
+   72  git tags
+   73  git init
+   74  git remote add origin git@github.com:EdgarsDremakovs/dummy.git
+   75  git fetch --tags
+   76  git tags
+   77  git fetch origin tag ver1
+   78  git checkout -b tag-test ver1
+   79  ls
+   80  vi hello.txt
+   81  vi hello.sh
+   82  nano hello.sh
+   83  git add .
+   84  git commit -m "ver1"
+   85  git push -u origin tag-test
+   86  git merge
+   87  git status
+   88  git switch main
+   89  git merge
+   90  git merge tag-test
+   91  ls
+   92  git status
+   93  nano hello.sh
+   94  git merge tag-test
+   95  git add hello.sh
+   96  cit commit -m "hello change"
+   97  git commit -m "hello change"
+   98  git merge tag-test
+   99  git status
+  100  git push
+  101  git switch -c CR101
+  102  nano cr101.sh
+  103  git add cr101.sh ;git commit -m cr101.sh -m "cr101"
+  104  git push origin CR101
+  105  git switch -c CR102
+  106  nano cr101.sh
+  107  nano cr102.sh
+  108  git add cr102.sh ;git commit -m cr102.sh -m "cr102"
+  109  git push origin CR102
+  110  git pull origin main
+  111  git checkout main
+  112  git merge origin/CR102
+  113  git push -u origin main
+  114  git pull origin main
+  115  git status
+  116  git checkout main
+  117  git pull
+  118  git checkout main
+  119  git merge origin/CR102
+  120  git switch CR102
+  121  nano cr102.sh
+  122  git pull origin main
+  123  git checkoput main
+  124  git checkout main
+  125  git merge origin/CR102
+  126  git mush -u origin main
+  127  git push -u origin main
+  128  dir
+  129  cd devops/dummy
+  130  dir
+  131  git pull origin main
+  132  git checkout main
+  133  git merge origin/CR102
+  134  git push -u origin main
+  135  git pull
+  136  git pull origin main
+  137  git switch -c CR103
+  138  nano cr103.sh
+  139  git add cr103.sh ;git commit -m cr103.sh -m "cr103"
+  140  git push origin CR103
+  141  git pull origin main
+  142  git checkout main
+  143  git merge origin/CR103
+  144  git push -u origin main
+  145  git checkout -b test
+  146  nano testing.sh
+  147  git push -u origin main/test
+  148  git push -u origin main test
+  149  nano count1.sh
+  150  nano count2.sh
+  151  nano count1.sh#
+  152  nano count1.sh
+  153  ls -l
+  154  chmod +x count1.sh
+  155  chmod +x count2.sh
+  156  ls -l
+  157  sh ./count1.sh
+  158  nano count1.sh
+  159  nano count3.sh 
+  160  nano count4.sh 
+  161  sh ./count1.sh
+  162  nano count2.sh
+  163  sh ./count1.sh
+  164  git push -u origin main
+  165  git add .
+  166  git commit -m "script"
+  167  git push -u origin main
+  168  git status
+  169  git push -u origin/branch test
+  170  git push -u origin/branch_test
+  171  git switch main
+  172  ls -l
+  173  nano count1.sh
+  174  nano count2.sh
+  175  nano count3.sh
+  176  nano count4.sh
+  177  sh ./count1.sh
+  178  nano count5.sh
+  179  sh ./count1.sh
+  180  git add --all
+  181  git commit -m "count"
+  182  git push
+  183  nano count5.sh
+  184  nano count6.sh
+  185  bash count1.sh
+  186  dir
+  187  cd devops
+  188  dir
+  189  cd dummy
+  190  dir
+  191  cd..
+  192  cd ..
+  193  cd
+  194  dir
+  195  cd devops
+  196  cd dummy
+  197  ls -l
+  198  cd ..
+  199  dir
+  200  cd ..
+  201  ls -al ~/.ssh
+  202  cd devops
+  203  mkdir CA1
+  204  cd CA1
+  205  git clone git@github.com:pearse1104/CA1-MONDAY.GIT
+  206  gh auth login
+  207  git clone git@github.com:pearse1104/CA1-MONDAY.GIT
+  208  git clone git@github.com:pearse1104/CA1-MONDAY.git
+  209  ls
+  210  cd CA1-MONDAY
+  211  ls
+  212  bash runme.txt
+  213  nano runme.txt
+  214  bash ./runme.txt
+  215  bash./runme.txt
+  216  nano runme.txt
+  217  bash./runme.txt
+  218  bash ./runme.txt
+  219  bash runme.txt
+  220  nano runme.sh
+  221  bash ./runme.sh
+  222  ls
+  223  nano me.txt
+  224  git clone https://github.com/EdgarsDremakovs/devopsCA1.git
+  225  rm runme.sh
+  226  ls
+  227  mv me.txt devopsCA1
+  228  ls
+  229  mv runme.txt devopsCA1
+  230  ls
+  231  cd devopsCA1
+  232  git add --all
+  233  git commit -m "CA First Push"
+  234  git push
+  235  cd ..
+  236  git clone git@github.com:pearse1104/X00212206.git
+  237  ls
+  238  cd devopsCA1
+  239  ls
+  240  copy me.txt CA1-MONDAY
+  241  mv me.txt CA1-MONDAY/X00212206
+  242  mv me.txt CA1-MONDAY
+  243  MV runme.txt CA1-MONDAY
+  244  mv runme.txt CA1-MONDAY
+  245  dir
+  246  cd ..
+  247  ls
+  248  cd ..
+  249  ls
+  250  cd CA1-MONDAY
+  251  cd devopsCA1
+  252  ls
+  253  cd CA1-MONDAY
+  254  cd ..
+  255  dir
+  256  git clone git@github.com:EdgarsDremakovs/devopsCA1.git
+  257  dir
+  258  cd devops
+  259  cd devopsca1
+  260  cd devopsCA1
+  261  dir
+  262  git pull
+  263  ls
+  264  rm CA1-MONDAY
+  265  git pull
+  266  ls
+  267  git fetch
+  268  ls
+  269  ls -l
+  270  cd ..
+  271  dir
+  272  cd X00212206
+  273  nano runme.sh
+  274  bash runme.sh
+  275  ls
+  276  echo "echo &USER > me.txt" > runme.txt
+  277  nano runme.txt
+  278  ls
+  279  rm runme.sh
+  280  git add --all
+  281  git commit -m "CA Push"
+  282  git push
+  283  git checkout -b "ca1branch"
+  284  ls
+  285  nano me.txt
+  286  git add -all
+  287  git commit -m "ca1ver2"
+  288  git push
+  289  git add me.txt
+  290  git commit -m "ca1ver2"
+  291  git push
+  292  git switch main
+  293  history > history.txt
+  294  git add --all
+  295  git commit -m "history"
+  296  git push
+  297  nano history.txt
+  298  git switch ca1ver2
+  299  ls -l
+  300  git switch "ca1ver2"
+  301  git switch ca1ver2
+  302  dir
+  303  cd devops
+  304  dir
+  305  mdkir week9
+  306  mkdir week9
+  307  cd week9
+  308  git clone git@github.com:EdgarsDremakovs/Lab9.git
+  309  nano validate-data.sh
+  310  bash validate-data.sh "Edgars Dremakovs" "1234567890123456"
+  311  nano validate-data.sh
+  312  bash validate-data.sh "Edgars Dremakovs" "1234567890123456"
+  313  bash validate-data.sh "Edgars Dremak" "1234567890"
+  314  nano validate-data.sh
+  315  bash validate-data.sh "Edgars Drema" "123456789"
+  316  nano validate-data.sh
+  317  bash validate-data.sh "Edgars Drema" "123456789"
+  318  nano validate-data.sh
+  319  bash validate-data.sh "Edgars Drema" "123456789"
+  320  nano validate-data.sh
+  321  bash validate-data.sh "Edgars Drema" "123456789"
+  322  nano validate-data.sh
+  323  bash validate-data.sh Edgars Drema 123456789
+  324  nano validate-data.sh
+  325  bash validate-data.sh Edgars Drema 123456789
+  326  bash validate-data.sh "Edgars Drema" "123456789"
+  327  nano validate-data.sh
+  328  bash validate-data.sh "Edgars Drema" "123456789"
+  329  nano validate-data.sh
+  330  bash validate-data.sh Edgars Drema 123456789
+  331  nano validate-data.sh
+  332  bash validate-data.sh "Edgars Drema" "123456789"
+  333  nano validate-data.sh
+  334  sh validate-data.sh "Edgars Drema" "123456789"
+  335  nano validate-data.sh
+  336  sh validate-data.sh "Edgars D" "1234567"
+  337  nano validate-data.sh
+  338  sh validate-data.sh "Edgars D" "1234567"
+  339  sh validate-data.sh "Edgars" "1234567"
+  340  nano validate-data.sh
+  341  sh validate-data.sh "Edgars" "1234567"
+  342  nano validate-data.sh
+  343  sh validate-data.sh "Edgars" "1234567"
+  344  nano validate-data.sh
+  345  sh validate-data.sh "Edgars" "1234567"
+  346  nano validate-data.sh
+  347  sh validate-data.sh "Edgars" "1234567"
+  348  sh validate-data.sh "Edgars Dremakovs" "1234567"
+  349  sh validate-data.sh "Edgars" "1234567890123456"
+  350  nano basictest.yml
+  351  git add -a
+  352  git add all
+  353  git add .
+  354  git add --a
+  355  git add --A
+  356  git ad .
+  357  git add .
+  358  gl auth login
+  359  gh auth login
+  360  git add .
+  361  git commit .
+  362  git init
+  363  git add .
+  364  git commit .
+  365  git add .
+  366  ls
+  367  mv basictest.yml Lab9
+  368  mv validate-data.sh Lab9
+  369  ls
+  370  cd Lab9
+  371  dir
+  372  git add .
+  373  git commit -m "Data"
+  374  git push
+  375  dir
+  376  cd devops
+  377  dir
+  378  mkdir week10
+  379  cd week10
+  380  dir
+  381  ls
+  382  tar xvf doc.tar
+  383  cd docker-bash
+  384  dir
+  385  docker build -t bash .
+  386  docker run -t bash
+  387  dir
+  388  cd ..
+  389  dir
+  390  cd docker-your-bash
+  391  dir
+  392  ls
+  393  docker create
+  394  nano urhellow.sh
+  395  cl
+  396  clear
+  397  docker create
+  398  docker create --help
+  399  ls
+  400  docker create ur-bash
+  401  docker create urhellow.sh
+  402  docker build -t bash .
+  403  dir
+  404  cd ..
+  405  dir
+  406  cd docker-bash
+  407  dir
+  408  cd ..
+  409  dir
+  410  cd docker-your-bash
+  411  docker create
+  412  touch dockerfile
+  413  dir
+  414  docker build -t bash .
+  415  rm dockerfile
+  416  cd ..
+  417  dir
+  418  cd docker-bash
+  419  nano dockerfile
+  420  cd ..
+  421  cd docker-your-bash
+  422  touch dockerfile
+  423  nano dockerfile
+  424  docker build -t bash .
+  425  dir
+  426  nano dockerfile
+  427  docker build -t bash .
+  428  dir
+  429  docker create -t bash .
+  430  dir
+  431  ls
+  432  docker container create --name 
+  433  docker images
+  434  nano dockerfile
+  435  cd ..
+  436  dir
+  437  cd docker-py2test
+  438  dir
+  439  nano dockerfile
+  440  docker build -t bash .
+  441  dir
+  442  docker images
+  443  nano dockerfile
+  444  docker run -t bash
+  445  cd ../dokcer-py3test
+  446  cd ..
+  447  dir
+  448  cd docker-py3test
+  449  dir
+  450  touch dockerfile
+  451  nano dockerfile
+  452  docker build -t bash .
+  453  docker run -t bash
+  454  docker ps -a
+  455  docker images
+  456  cd ..
+  457  dir
+  458  cd docker-your-bash
+  459  docker build -t bash .
+  460  docker run -t bash
+  461  cd ..
+  462  dir
+  463  mkdir ubuntu
+  464  cd ubuntu
+  465  dir
+  466  cd devops
+  467  dir
+  468  mdkir week11
+  469  mkdir week11
+  470  cd week11
+  471  git clone https://github.com/EdgarsDremakovs/Lab11.git
+  472  nano index.html
+  473  ls
+  474  mv index.html Lab11
+  475  dir
+  476  cd Lab11
+  477  ls
+  478  git add .
+  479  git commit -m "Index"
+  480  git push -u origin main
+  481  nano cdcd.yml
+  482  ls
+  483  nano cdcd.yml
+  484  ls -l
+  485  ls -a
+  486  nano cdcd.yml
+  487  git push .
+  488  git commit -m "yaml"
+  489  git add cdcd.yml
+  490  git commit -m "yaml"
+  491  git push -u origin main
+  492  nano cdcd.yml
+  493  git add cdcd.yml
+  494  git commit -m "cdcd v1"
+  495  git push -u origin main
+  496  ls
+  497  nano index.html
+  498  git add index.html
+  499  git commit -m "html"
+  500  git push -u origin main
+  501  dir
+  502  cd devops
+  503  dir
+  504  mkdir CA2
+  505  cd CA2
+  506  git clone git@github.com:EdgarsDremakovs/DevOpsCA2q1.git
+  507  dir
+  508  git clone git@github.com:pearse1104/devopsCA2q1
+  509  dir
+  510* cd devopsCA2q
+  511  ls
+  512  mv cicd.yml ..
+  513  ls
+  514  mv index.html ..
+  515  cd ..
+  516  ls
+  517  mv cicd.yml DevOpsCA2q1
+  518  mv index.html DevOpsCA2q1
+  519  cd DevOpsCA2q1
+  520  ls
+  521  cd ..
+  522  dir
+  523  git clone git@github.com:pearse1104/devopsCA2q2
+  524  git clone git@github.com:EdgarsDremakovs/DevOpsCA2q2.git
+  525  cd DevOpsCA2q1
+  526  nano index.html
+  527  nano cicd.yml
+  528  git add --all
+  529  git commit -m "Q1 Push"
+  530  git push
+  531  nano cicd.yml
+  532  whoami > Me.txt
+  533  history > History.txt
+  534  nano History.txt
+  535  git add --all
+  536  git commit -m "Q1 History+Me"
+  537  git push
+  538  mkdir .github/workflows/
+  539  git pull
+  540  ls
+  541  mkdir workflows
+  542  mv cicd.yml workflows
+  543  git add --all
+  544  history > History.txt
+  545  git add --all
+  546  git commit -m "workflow"
+  547  git push
+  548  cd ..
+  549  ls
+  550  cd DevOpsCA2q2
+  551  ls
+  552  cd ..
+  553  git clone git@github.com:pearse1104/DevOpsCA2q2.git
+  554  git clone git@github.com:EdgarsDremakovs/DevopsCA2q2.git
+  555  rm DevOpsCA2q2
+  556  ls
+  557  cd DevopsCA2q2
+  558  git clone git@github.com:pearse1104/DevOpsCA2q2.git
+  559  ls
+  560  mv DevOpsCA2q2
+  561  cd DevOpsCA2q2
+  562  ls
+  563  mv bash-ci.yml ..
+  564  mv hello.sh ..
+  565  mv index.html ..
+  566  cd ..
+  567  ls
+  568  rm DevOpsCA2q2
+  569  nano bash.ci.yml
+  570  nano bash-ci.yml
+  571  cd ..
+  572  dir
+  573  cd DevOpsCA2q1
+  574  dir
+  575  cd workflows
+  576  dir
+  577  nano cicd.yml
+  578  cd ..
+  579  cd DevOpsCA2q2
+  580  nano cicd.yml
+  581  nano bash-ci.yml
+  582  nano cicd.yml
+  583  nano cicd.ymlcd workflow
+  584  cd workflow
+  585  ls
+  586  cd workflows
+  587  nano cicd.yml
+  588  cd ..
+  589  cd DevOpsCA2q2
+  590  ls
+  591  cd ..
+  592  ls
+  593  devopsCa2q2
+  594  cd devopsCa2q2
+  595  ls
+  596  dir
+  597  cd DevopsCA2q2
+  598  dir
+  599  nano bash-ci.yml
+  600  cd ..
+  601  cd DevOpsCA2q1
+  602  ls
+  603  cd workflows
+  604  ls
+  605  nano cicd.yml
+  606  cd ..
+  607  cd DevopsCA2q2
+  608  ls
+  609  nano bash-ci.yml
+  610  nano hello.sh
+  611  nano bash-ci.yml
+  612  git add --all
+  613  git rm --cached DevOpsCA2q2
+  614  ls
+  615  git add --all
+  616  git commit -m "first push to test"
+  617  git push
+  618  git pull
+  619  dir
+  620  ls
+  621  git pull
+  622  ls
+  623  git checkout -b "BASH-CI"
+  624  nano hello.sh
+  625  git merge "BASH-CI"
+  626  git push origin main
+  627  git add --all
+  628  git commit -m "branch"
+  629  git push origin BASH-CI
+  630  git switch main
+  631  whoami > Me.txt
+  632  history > History.txt
